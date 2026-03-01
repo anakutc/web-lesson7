@@ -162,3 +162,48 @@ top: 20px;
 .btm{
   left: 48%;
 }
+
+.footer-header{
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  justify-content: center;
+  padding: 60px;
+}
+
+.container{
+  display: flex;
+  justify-content: center;
+  flex-direction: row;
+  gap: 30px;
+  margin: 50px 340px;
+}
+
+.person{
+  position: relative;
+   width: 386px;
+  height: 532px;
+}
+
+.description{
+  position: absolute;
+  bottom: 20px;
+  left: 10%;
+  width: 70%;
+  background-color: #FFFFFF;
+  padding: 20px;
+}
+
+.description p{
+  font-weight: 600;
+  font-size: 25px;
+  line-height: 100%;
+  padding-bottom: 4px;
+}
+
+.description span{
+  color: #7D7D7D;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 135%;
+}
